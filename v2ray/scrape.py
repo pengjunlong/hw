@@ -290,6 +290,13 @@ def jichangx():
     return text
 
 
+@safe_fetch
+def haiwanai():
+    url = f"https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt"
+    text = fetch_text(url)
+    return text
+
+
 
 
 
@@ -509,7 +516,7 @@ if __name__ == "__main__":
             (jichangx, "jichangx"),
             (youyapai, "youyapai"),
             #(v2rayshareorg, "v2rayshareorg"),
-            #(free18, "free18"),
+            (haiwanai, "haiwanai"),
             (oneclash, "oneclash"),
         ]
 
